@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "loc": "Leeds, UK",
+    "home": "Flat / apartment",
+    "tenure": "Rent",
+    "heat": "Gas boiler",
+    "cook": "Gas hob",
+    "commute": "Petrol or diesel car",
+    "dist": 12,
+    "days": 5,
+    "diet": "Some meat",
+    "people": 2,
+    "flags": [
+      "asthma or allergies"
+    ],
+    "budget": "Low (under about 50)",
+    "extra": ""
+  },
+  "plan": {
+    "headline": "Most of your footprint here is the commute and the boiler. The air problem is the gas hob.",
+    "context": [
+      "Leeds winters are cold and damp, so heating and condensation matter more than cooling.",
+      "UK grid electricity is much cleaner than a decade ago, so swapping gas appliances for electric ones now pays off.",
+      "Check a live air-quality source before opening windows on busy-road days."
+    ],
+    "items": [
+      {
+        "id": "r1",
+        "category": "routine",
+        "title": "Cycle instead of driving two days a week",
+        "when": "Commute days",
+        "steps": [
+          "Pick the two days with the easiest weather or lightest loads.",
+          "Try the route once at the weekend to find the quietest roads.",
+          "Keep a waterproof layer at work."
+        ],
+        "cause": "48 fewer km in a petrol car each week, since cycling adds almost no emissions.",
+        "effect": "A petrol car emits roughly 0.17 kg CO₂e per km, so 48 km is about 8 kg a week, or around 380 kg over a working year. Fewer cold starts also means less exhaust right at your street.",
+        "co2e_kg_year": 380,
+        "air": "NO₂ outside ↓",
+        "effort": 2,
+        "cost": "Free",
+        "assumption": "47 working weeks, 0.17 kg CO₂e per km driven, cycling counted as zero."
+      },
+      {
+        "id": "r2",
+        "category": "routine",
+        "title": "Turn the heating down 1 °C and use a timer",
+        "when": "Every evening",
+        "steps": [
+          "Lower the thermostat by one degree.",
+          "Set heating to start 30 minutes before you wake and stop 30 minutes before bed.",
+          "Wear a layer instead of turning it up."
+        ],
+        "cause": "Your boiler burns less gas.",
+        "effect": "Each degree is commonly estimated to cut heating energy by about 8 to 10 percent. On about 7,000 kWh of gas that is roughly 110 kg CO₂e a year, and a smaller bill.",
+        "co2e_kg_year": 110,
+        "air": "",
+        "effort": 1,
+        "cost": "Free",
+        "assumption": "About 7,000 kWh of gas a year, mostly heating, at 0.18 kg CO₂e per kWh."
+      },
+      {
+        "id": "r3",
+        "category": "routine",
+        "title": "Swap one beef dinner a week for beans or lentils",
+        "when": "Twice a week",
+        "steps": [
+          "Swap mince for lentils or black beans in chilli or bolognese.",
+          "Batch cook on Sunday.",
+          "Keep tinned pulses in the cupboard for easy nights."
+        ],
+        "cause": "Beef carries many times the emissions of pulses per meal.",
+        "effect": "A beef dinner is often 4 to 6 kg CO₂e per person and a bean or lentil dinner under 1 kg, so each swap saves about 3.3 kg per person. For two people over 50 weeks that is around 330 kg.",
+        "co2e_kg_year": 330,
+        "air": "",
+        "effort": 1,
+        "cost": "Saves money",
+        "assumption": "Beef about 4.3 kg and pulses about 1 kg CO₂e per portion, 2 people, 50 weeks. Assumes beef is on your menu now."
+      },
+      {
+        "id": "a1",
+        "category": "air",
+        "title": "Switch the extractor on before you light the hob",
+        "when": "Every time you cook",
+        "steps": [
+          "Turn the fan on two minutes before lighting a ring.",
+          "Use the back rings, which the fan reaches best.",
+          "Leave it running ten minutes afterwards."
+        ],
+        "cause": "Gas flames release nitrogen dioxide and fine particles into the room.",
+        "effect": "A hood that vents outdoors can capture around half or more of cooking pollutants. For someone with asthma, lower indoor NO₂ means fewer triggers in the room you spend most evenings in.",
+        "co2e_kg_year": 0,
+        "air": "NO₂ ↓ PM2.5 ↓",
+        "effort": 1,
+        "cost": "Free",
+        "assumption": "Assumes the hood vents outside, not through a recirculating filter."
+      },
+      {
+        "id": "a2",
+        "category": "air",
+        "title": "Air the flat in short bursts, away from rush hour",
+        "when": "Morning and evening",
+        "steps": [
+          "Open windows on both sides for 5 to 10 minutes.",
+          "Avoid 7 to 9 am and 4 to 6 pm if you are near a main road.",
+          "Close them again before the room cools."
+        ],
+        "cause": "Fresh air replaces stale air faster than a slightly open window.",
+        "effect": "Opening windows wide for 5 to 10 minutes once or twice a day dilutes CO₂, moisture and cooking fumes quickly while losing little heat. Timing it outside traffic peaks avoids pulling road pollution in.",
+        "co2e_kg_year": 0,
+        "air": "CO₂ ↓ Humidity ↓",
+        "effort": 1,
+        "cost": "Free",
+        "assumption": "Indoor CO₂ above about 1,000 ppm usually signals stale air."
+      },
+      {
+        "id": "a3",
+        "category": "air",
+        "title": "Keep humidity between 40 and 60 percent",
+        "when": "Showers and drying days",
+        "steps": [
+          "Run the bathroom fan during and 15 minutes after a shower.",
+          "Dry laundry in one room with a window cracked, not on radiators.",
+          "Wipe condensation from windows in the morning."
+        ],
+        "cause": "Damp air feeds mould spores and dust mites.",
+        "effect": "Dust mites and mould grow quickly above roughly 60 percent humidity, and both are common asthma triggers. A cheap hygrometer shows when you are in the range.",
+        "co2e_kg_year": 0,
+        "air": "Mould risk ↓",
+        "effort": 2,
+        "cost": "£",
+        "assumption": "A hygrometer costs about £8 to £10."
+      },
+      {
+        "id": "s1",
+        "category": "swap",
+        "title": "Wash at 30 °C and line dry",
+        "when": "Laundry day",
+        "steps": [
+          "Use a 30 °C eco cycle for everyday loads.",
+          "Use a rack near an open window instead of the dryer.",
+          "Keep 60 °C for towels and bedding when needed."
+        ],
+        "cause": "Less electricity to heat water and no tumble drying.",
+        "effect": "A cooler wash plus line drying saves roughly 0.6 to 1 kg CO₂e per load. At three loads a week that is around 100 kg a year.",
+        "co2e_kg_year": 100,
+        "air": "",
+        "effort": 1,
+        "cost": "Free",
+        "assumption": "Assumes you tumble-dry now. 150 loads a year, about 0.2 kg CO₂e per kWh of UK grid electricity."
+      },
+      {
+        "id": "s2",
+        "category": "swap",
+        "title": "Replace spray air fresheners with ventilation",
+        "when": "When the flat smells stale",
+        "steps": [
+          "Find the source: bin, damp towel, drains.",
+          "Air the room for five minutes.",
+          "If you want a scent, use a bowl of baking soda."
+        ],
+        "cause": "Sprays and plug-ins add volatile organic compounds to the room.",
+        "effect": "Those compounds can irritate airways. Five to ten minutes of ventilation a day clears the smell without adding anything, and saves the aerosol and plastic too.",
+        "co2e_kg_year": 0,
+        "air": "VOCs ↓",
+        "effort": 1,
+        "cost": "Saves money",
+        "assumption": "No CO₂e figure: the benefit is mainly air quality."
+      }
+    ]
+  }
+}

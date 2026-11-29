@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airwise</title>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#EDE9FE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#150F2B" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Low-emission routines, indoor air fixes and greener swaps tailored to where and how you live, with the direct impact of each choice explained.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<link rel="modulepreload" href="/js/main.js">
+<link rel="modulepreload" href="/js/api.js">
+<link rel="modulepreload" href="/js/dom.js">
+<link rel="modulepreload" href="/js/form.js">
+<link rel="modulepreload" href="/js/plan.js">
+<link rel="modulepreload" href="/js/render.js">
+<link rel="modulepreload" href="/js/storage.js">
+</head>
+<body>
+<a class="skip" href="#plan">Skip to your plan</a>
+<div class="wrap">
+  <header>
+    <h1 class="mark">Air<span>wise</span></h1>
+    <p class="lede">Tell it where you live and how you live. It builds <strong>low-emission routines</strong>, <strong>indoor air fixes</strong> and <strong>greener swaps</strong> for you, and shows the cause and effect behind each one.</p>
+  </header>
+
+  <main class="cols" id="main">
+    <form class="panel" id="form" novalidate aria-labelledby="form-title">
+      <h2 id="form-title">Your setup</h2>
+      <div class="field"><label for="loc">City or area</label><input type="text" id="loc" maxlength="80" autocapitalize="words" autocomplete="address-level2" placeholder="e.g. Leeds, UK" required aria-describedby="loc-error">
+        <p class="field-err" id="loc-error" role="alert" hidden></p></div>
+      <div class="field"><label for="home">Home</label>
+        <select id="home"><option>Flat / apartment</option><option>Terraced or semi house</option><option>Detached house</option><option>Room in shared house</option></select></div>
+      <div class="row2">
+        <div class="field"><label for="tenure">Rent or own</label>
+          <select id="tenure"><option>Rent</option><option>Own</option></select></div>
+        <div class="field"><label for="people">People at home</label><input type="number" id="people" min="1" max="12" inputmode="numeric"></div>
+      </div>
+      <div class="field"><label for="heat">Heating</label>
+        <select id="heat"><option>Gas boiler</option><option>Electric heaters</option><option>Heat pump</option><option>Wood or solid fuel</option><option>District heating</option><option>Not sure</option></select></div>
+      <div class="row2">
+        <div class="field"><label for="cook">Cooking</label>
+          <select id="cook"><option>Gas hob</option><option>Electric hob</option><option>Induction</option><option>Not sure</option></select></div>
+        <div class="field"><label for="diet">Food</label>
+          <select id="diet"><option>Meat most days</option><option>Some meat</option><option>Vegetarian</option><option>Vegan</option></select></div>
+      </div>
+      <div class="field"><label for="commute">Main way to get around</label>
+        <select id="commute"><option>Petrol or diesel car</option><option>Hybrid car</option><option>Electric car</option><option>Bus, tram or train</option><option>Bike or walking</option><option>Work from home</option></select></div>
+      <div class="row2">
+        <div class="field"><label for="dist">Km each way</label><input type="number" id="dist" min="0" max="500" inputmode="numeric"></div>
+        <div class="field"><label for="days">Days a week</label><input type="number" id="days" min="0" max="7" inputmode="numeric"></div>
+      </div>
+      <fieldset>
+        <legend class="legend">Worth knowing</legend>
+        <div class="checks" id="flags">
+          <label class="check"><input type="checkbox" value="asthma or allergies"><span>Asthma / allergies</span></label>
+          <label class="check"><input type="checkbox" value="young children"><span>Young kids</span></label>
+          <label class="check"><input type="checkbox" value="pets"><span>Pets</span></label>
+          <label class="check"><input type="checkbox" value="damp or mould"><span>Damp / mould</span></label>
+          <label class="check"><input type="checkbox" value="busy road outside"><span>Busy road</span></label>
+          <label class="check"><input type="checkbox" value="someone smokes indoors"><span>Smoking indoors</span></label>
+        </div>
+      </fieldset>
+      <div class="field"><label for="budget">Budget</label>
+        <select id="budget"><option>Free changes only</option><option selected>Low (under about 50)</option><option>Flexible</option></select></div>
+      <div class="field"><label for="extra">Anything else</label><textarea id="extra" maxlength="400" placeholder="Work shifts, a small balcony, no car parking…"></textarea></div>
+      <button class="btn primary" id="go" type="submit">Build my plan</button>
+      <p class="note">The plan is written by Claude from your answers. Sizes are estimates from typical emission factors, not live air readings. Your last plan is saved only in this browser.</p>
+      <button class="btn small" id="clear" type="button" hidden>Clear saved plan</button>
+    </form>
+
+    <section class="plan" id="plan" tabindex="-1" aria-label="Your plan"></section>
+  </main>
+</div>
+<div id="live" class="sr-only" role="status" aria-live="polite"></div>
+<noscript><p class="status noscript">Airwise needs JavaScript to build and show your plan.</p></noscript>
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
