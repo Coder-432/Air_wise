@@ -1,14 +1,11 @@
 # Airwise
 
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Tests: Python, JavaScript, browser](https://img.shields.io/badge/tests-Python%20%C2%B7%20JS%20%C2%B7%20browser-brightgreen)
 ![Types: mypy strict](https://img.shields.io/badge/types-mypy%20strict-blue)
-![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
-![Dependencies: none](https://img.shields.io/badge/runtime%20dependencies-none-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
 A GenAI assistant that turns where and how you live into a personal plan: **low-emission daily routines**, **indoor air quality fixes** and **greener swaps**. Every suggestion explains its direct impact: what changes, what that does, how big it is, and what the estimate assumes.
-
-![Airwise screenshot](docs/screenshot.png)
 
 ## Contents
 
