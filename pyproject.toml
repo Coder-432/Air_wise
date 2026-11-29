@@ -1,0 +1,13 @@
+[project]
+name = "airwise"
+version = "1.2.0"
+description = "GenAI assistant for low-emission routines, indoor air quality and sustainable swaps, with the direct impact of each choice explained."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[tool.mypy]
+strict = true
+python_version = "3.10"
+files = ["airwise", "server.py"]

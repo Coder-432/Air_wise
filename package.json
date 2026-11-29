@@ -1,0 +1,17 @@
+{
+  "name": "airwise",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Front end tests and browser checks for Airwise. The app itself has no dependencies.",
+  "scripts": {
+    "test": "node --test \"tests/js/*.test.js\"",
+    "e2e": "node scripts/e2e.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
